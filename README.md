@@ -1,3 +1,19 @@
+# Tamburini’s prediction of forty-five for the five-five Ramsey number
+
+## Original statement
+
+Tamburini’s heuristic predicts that $R(5,5)=45$. In other words, 45 is the least number of vertices such that every simple graph on that many vertices contains a clique of size 5 or an independent set of size 5.
+
+## Source or original work
+
+Tamburini, Random-projector quantum diagnostics of Ramsey numbers and a prime-factor heuristic for the five-five case (2025), version 2, p. 7, after Table II.
+
+## Definitions and assumptions
+
+Graphs are finite, undirected and simple. The number of vertices ranges over the natural numbers.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
